@@ -291,7 +291,7 @@
       },
       {
         "name": "Guinée équatoriale",
-        "capital": "Malabo"
+        "capital": "Ciudad de la Paz"
       },
       {
         "name": "Kenya",
@@ -677,7 +677,7 @@
       },
       {
         "name": "Kazakhstan",
-        "capital": "Noursoultan"
+        "capital": "Astana"
       },
       {
         "name": "Kirghizistan",
@@ -718,6 +718,10 @@
       {
         "name": "Ouzbékistan",
         "capital": "Tachkent"
+      },
+      {
+        "name": "Palestine",
+        "capital": "Ramallah"
       },
       {
         "name": "Pakistan",
@@ -815,7 +819,7 @@
       },
       {
         "name": "Palaos",
-        "capital": "Melekeok"
+        "capital": "Ngerulmud"
       },
       {
         "name": "Papouasie-Nouvelle-Guinée",
