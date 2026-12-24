@@ -1,6 +1,6 @@
 import {createContext, PropsWithChildren, useCallback, useContext} from "react";
 import Continent from "../interfaces/continent.interface";
-const continentJson = require('../resources/continents.json');
+import continentJson from '../resources/continents.json';
 
 interface ContinentContextType {
 	continents: Array<Continent>;

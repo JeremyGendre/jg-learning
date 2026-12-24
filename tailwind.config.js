@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
-module.exports = {
-  content: ["./src/**/*.{html,js,ts,tsx,jsx}"],
+export default {
+  content: ["./index.html", "./src/**/*.{html,js,ts,tsx,jsx}"],
   theme: {
     extend: {
       backgroundSize: {
